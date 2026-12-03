@@ -1,0 +1,1 @@
+napravi novi branch za random novi feature, taj feature nazovi airways onda u tom branchu napravi novi txt file koji se zove ččokolada u kojem ces napisat nesto, taj file mergeaj sa marelicom editaj ččokoladu unutar marelice (napisi nesto bezveze) i onda obriši branch
